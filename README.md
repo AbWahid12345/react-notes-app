@@ -2,10 +2,6 @@
 
 A simple notes application built with **React**, **Vite**, and **Tailwind CSS**. Create notes with a heading and description, view them as note cards, and delete them when they are no longer needed.
 
-## Screenshot
-
-![React Notes App screenshot](./assets/notes-app-screenshot.webp)
-
 ## Features
 
 - Create notes with a heading and details.
