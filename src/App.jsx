@@ -13,6 +13,8 @@ const App = () => {
 
   const submitHandler = (e) => {
     e.preventDefault()
+    
+    if (!title.trim() || !details.trim()) return;
 
     const copyTask = [...task];
 
@@ -40,9 +42,7 @@ const App = () => {
   return (
     <div className='min-h-screen lg:flex bg-black text-white'>
 
-      <form onSubmit={(e) => {
-        submitHandler(e)
-      }} className='flex gap-4 lg:w-1/2 p-10 flex-col items-start'>
+      <form onSubmit={submitHandler} className='flex gap-4 lg:w-1/2 p-10 flex-col items-start'>
 
         <h1 className='text-4xl mb-2 font-bold'>Add Notes</h1>
 
@@ -50,6 +50,7 @@ const App = () => {
         <input
           type="text"
           placeholder='Enter Notes Heading'
+          required
           className='px-5 w-full font-medium py-2 border-2 outline-none rounded '
           value={title}
           onChange={(e) => {
@@ -59,7 +60,7 @@ const App = () => {
 
         {/* DETAILED VALA INPUT  */}
         <textarea
-          type="text"
+          required
           className='px-5 w-full font-medium h-32 py-2 flex items-start flex-row border-2 outline-none  rounded '
           placeholder='Write Details here'
           value={details}
