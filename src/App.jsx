@@ -5,28 +5,36 @@ const App = () => {
   const [title, setTitle] = useState('')
   const [details, setDetails] = useState('')
 
-  const [task, setTask] = useState([])
+  const [task, setTask] = useState(() => {
+    const savedTasks = localStorage.getItem('notes');
+
+    return savedTasks ? JSON.parse(savedTasks) : [];
+  });
 
   const submitHandler = (e) => {
     e.preventDefault()
 
     const copyTask = [...task];
 
-    copyTask.push({ title, details })
+    copyTask.push({ title, details });
 
-    setTask(copyTask)
+    setTask(copyTask);
 
-    setTitle('')
-    setDetails('')
+    localStorage.setItem('notes', JSON.stringify(copyTask));
+
+    setTitle('');
+    setDetails('');
   }
 
 
   const deleteNote = (idx) => {
     const copyTask = [...task];
 
-    copyTask.splice(idx, 1)
+    copyTask.splice(idx, 1);
 
-    setTask(copyTask)
+    setTask(copyTask);
+
+    localStorage.setItem('notes', JSON.stringify(copyTask));
   }
 
   return (
