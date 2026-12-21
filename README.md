@@ -1,16 +1,69 @@
-# React + Vite
+# React Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple notes application built with **React**, **Vite**, and **Tailwind CSS**. Create notes with a heading and description, view them as note cards, and delete them when they are no longer needed.
 
-Currently, two official plugins are available:
+## Screenshot
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![React Notes App screenshot](./assets/notes-app-screenshot.webp)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Create notes with a heading and details.
+- Display saved notes as individual cards.
+- Delete individual notes.
+- Persist notes in the browser using `localStorage`.
+- Restore saved notes when the app is reopened or refreshed.
+- Basic required-field validation to prevent empty submissions.
+- Responsive layout for smaller and larger screens.
 
-## Expanding the ESLint configuration
+## Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- Browser `localStorage`
+
+## Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/AbWahid12345/react-notes-app.git
+   ```
+
+2. Enter the project directory:
+
+   ```bash
+   cd react-notes-app
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL printed in the terminal (Vite commonly uses `http://localhost:5173`).
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+Vite creates the production-ready files in the `dist` directory.
+
+## Data Storage
+
+Notes are stored in the browser's `localStorage` under the key `notes`. They remain available after refreshing the page in the same browser profile, but they are not synced between devices or browsers because this project does not use a backend database.
+
+## Project Status
+
+Completed as a learning project while studying React fundamentals, state management, form handling, array operations, and browser storage.
