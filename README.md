@@ -63,3 +63,6 @@ Notes are stored in the browser's `localStorage` under the key `notes`. They rem
 ## Project Status
 
 Completed as a learning project while studying React fundamentals, state management, form handling, array operations, and browser storage.
+
+## Author
+Abdul Wahid (inspired by Sheriyans Coding School)
